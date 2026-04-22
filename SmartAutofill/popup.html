@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, sans-serif; padding: 15px; width: 320px; color: #2D2D2D; }
+    h3 { margin-top: 0; margin-bottom: 10px; }
+    .field-row { display: flex; gap: 5px; margin-bottom: 10px; align-items: center; }
+    input { flex: 1; padding: 8px; border: 1px solid #949494; border-radius: 4px; }
+    input:focus { outline: 2px solid #2887EB; border-color: transparent; }
+    .key-input { max-width: 100px; font-weight: bold; }
+    button { padding: 8px; font-weight: bold; border: none; border-radius: 4px; cursor: pointer; transition: background 0.2s;}
+    .primary-btn { background: #2887EB; color: white; width: 100%; margin-top: 10px;}
+    .primary-btn:hover { background: #0C84DB; }
+    .secondary-btn { background: #E0E0E0; color: #333; width: 100%; margin-top: 5px;}
+    .secondary-btn:hover { background: #CFCFCF; }
+    .remove-btn { background: #ff4d4d; color: white; padding: 8px 12px; }
+    .status { margin-top: 10px; font-size: 13px; color: #1F662C; text-align: center; height: 15px; font-weight: bold;}
+  </style>
+</head>
+<body>
+  <h3>Saved Autofill Profile</h3>
+  
+  <div id="fieldsContainer">
+    </div>
+
+  <button id="addFieldBtn" class="secondary-btn">+ Add Custom Field</button>
+  <button id="saveBtn" class="primary-btn">Save Settings</button>
+  <div id="status" class="status"></div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
